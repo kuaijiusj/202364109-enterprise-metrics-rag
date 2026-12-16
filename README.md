@@ -2,7 +2,7 @@
 
 - 姓名：孙佳
 - 学号：202364109
-- 专业班级：23级大数据（数据管理方向）班
+- 专业班级：23级大数据管理与应用3班
 - 完成日期：2026-12-15
 - GitHub 仓库：https://github.com/kuaijiusj/202364109-enterprise-metrics-rag
 
