@@ -1,0 +1,643 @@
+[
+  {
+    "id": "E01",
+    "question": "FIN-001 营业收入怎么计算？",
+    "expected_type": "answer",
+    "actual_type": "answer",
+    "expected_ids": [
+      "FIN-001"
+    ],
+    "actual_ids": [
+      "FIN-001"
+    ],
+    "expected_keywords": [
+      "主营业务收入",
+      "其他业务收入"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.02,
+    "answer": "FIN-001 营业收入\n业务定义：企业在日常经营活动中形成的、会导致所有者权益增加的经济利益总流入，不含增值税。\n计算公式：营业收入 = 主营业务收入 + 其他业务收入；以合并抵销后金额为准。\n统计口径：权责发生制；按控制权转移确认；不含代收代付、政府补助、营业外收入。\n数据源：财务核算系统总账科目 6001、6051。\n责任部门：财务部报表组。\n版本/生效：v3.1 / 2026-04-01；状态：现行\n引用：[FIN-001｜财务指标管理制度 v3.1｜v3.1｜2026-04-01｜财务指标管理制度 v3.1，第17段，FIN-001条款]"
+  },
+  {
+    "id": "E02",
+    "question": "FIN-004 毛利率怎么算？",
+    "expected_type": "answer",
+    "actual_type": "answer",
+    "expected_ids": [
+      "FIN-004"
+    ],
+    "actual_ids": [
+      "FIN-004"
+    ],
+    "expected_keywords": [
+      "营业成本",
+      "运费"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.01,
+    "answer": "FIN-004 毛利率（财务口径）\n业务定义：毛利占营业收入的比重，反映主营业务盈利能力。\n计算公式：毛利率 =（营业收入 −（营业成本 − 运费））÷ 营业收入 × 100%\n统计口径：分子分母均为不含税、合并抵销后金额；营业成本剔除运费并单列；不扣期间费用。\n数据源：FIN-001、FIN-003。\n责任部门：财务部报表组。\n版本/生效：v3.1-CR-B-01 / 2026-12-01；状态：现行\n引用：[FIN-004｜财务指标管理制度 v3.1｜v3.1-CR-B-01｜2026-12-01｜财务指标管理制度 v3.1，第39段，FIN-004条款]\n变更提示：本卡为2026-12-01起的新口径；2026-12-01之前使用v3.1旧公式，跨期比较须注明版本。"
+  },
+  {
+    "id": "E03",
+    "question": "FIN-015 应收账款周转率的公式是什么？",
+    "expected_type": "answer",
+    "actual_type": "answer",
+    "expected_ids": [
+      "FIN-015"
+    ],
+    "actual_ids": [
+      "FIN-015"
+    ],
+    "expected_keywords": [
+      "平均应收账款",
+      "营业收入"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.0,
+    "answer": "FIN-015 应收账款周转率\n业务定义：反映应收账款回收效率的指标。\n计算公式：应收账款周转率 = 营业收入 ÷ 平均应收账款余额；平均应收账款 =（期初 + 期末）÷ 2。\n统计口径：营业收入为不含税金额；应收账款含应收账款与应收票据中的商业承兑票据。\n数据源：合并利润表、资产负债表。\n责任部门：财务部报表组。\n版本/生效：v3.1 / 2026-04-01；状态：现行\n引用：[FIN-015｜财务指标管理制度 v3.1｜v3.1｜2026-04-01｜财务指标管理制度 v3.1，第120段，FIN-015条款]"
+  },
+  {
+    "id": "E04",
+    "question": "OPS-001 GMV 的口径是什么？",
+    "expected_type": "answer",
+    "actual_type": "answer",
+    "expected_ids": [
+      "OPS-001"
+    ],
+    "actual_ids": [
+      "OPS-001"
+    ],
+    "expected_keywords": [
+      "含税",
+      "不扣除退款"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.01,
+    "answer": "OPS-001 GMV（下单口径）\n业务定义：统计周期内所有已提交订单的商品金额总和，用于衡量交易规模。\n计算公式：GMV = Σ（订单商品单价 × 数量），按订单提交时间归集。\n统计口径：含税；不扣除退款、取消、优惠；包含已提交但未支付的订单；不含运费。\n数据源：交易系统订单表。\n责任部门：运营部数据组。\n版本/生效：2026Q3 / 2026-07-01；状态：现行\n引用：[OPS-001｜运营报表口径说明 2026Q3｜2026Q3｜2026-07-01｜运营报表口径说明 2026Q3，第8段，OPS-001条款]"
+  },
+  {
+    "id": "E05",
+    "question": "OPS-002 净销售额怎么算？",
+    "expected_type": "answer",
+    "actual_type": "answer",
+    "expected_ids": [
+      "OPS-002"
+    ],
+    "actual_ids": [
+      "OPS-002"
+    ],
+    "expected_keywords": [
+      "退款金额",
+      "优惠金额"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.0,
+    "answer": "OPS-002 净销售额\n业务定义：统计周期内实际成交并扣除退款、优惠后的商品销售额。\n计算公式：净销售额 = 成交订单商品金额 − 退款金额 − 优惠金额。\n统计口径：含税；按支付完成时间归集；不含运费；不含取消订单。\n数据源：交易系统订单表、退款表。\n责任部门：运营部数据组。\n版本/生效：2026Q3 / 2026-07-01；状态：现行\n引用：[OPS-002｜运营报表口径说明 2026Q3｜2026Q3｜2026-07-01｜运营报表口径说明 2026Q3，第15段，OPS-002条款]"
+  },
+  {
+    "id": "E06",
+    "question": "OPS-009 履约率怎么算？",
+    "expected_type": "answer",
+    "actual_type": "answer",
+    "expected_ids": [
+      "OPS-009"
+    ],
+    "actual_ids": [
+      "OPS-009"
+    ],
+    "expected_keywords": [
+      "时效内履约订单数",
+      "应履约订单数"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.0,
+    "answer": "OPS-009 履约率\n业务定义：在承诺时效内完成履约的订单占应履约订单的比重。\n计算公式：履约率 = 时效内履约订单数 ÷ 应履约订单数 × 100%。\n统计口径：应履约订单指已支付且未取消的订单；不含预售、定制订单；按承诺送达时间判断。\n数据源：订单表、物流表。\n责任部门：运营部履约组。\n版本/生效：2026Q3 / 2026-07-01；状态：现行\n引用：[OPS-009｜运营报表口径说明 2026Q3｜2026Q3｜2026-07-01｜运营报表口径说明 2026Q3，第62段，OPS-009条款]"
+  },
+  {
+    "id": "E07",
+    "question": "OPS-010 库存周转天数怎么算？",
+    "expected_type": "answer",
+    "actual_type": "answer",
+    "expected_ids": [
+      "OPS-010"
+    ],
+    "actual_ids": [
+      "OPS-010"
+    ],
+    "expected_keywords": [
+      "平均库存金额",
+      "统计天数"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.0,
+    "answer": "OPS-010 库存周转天数\n业务定义：平均库存周转一次所需的天数。\n计算公式：库存周转天数 = 平均库存金额 ÷ 销售成本 × 统计天数。\n统计口径：平均库存 =（期初 + 期末）÷ 2；销售成本为含税商品成本；统计天数按自然日计算。\n数据源：库存系统、交易系统。\n责任部门：运营部库存组。\n版本/生效：2026Q3 / 2026-07-01；状态：现行\n引用：[OPS-010｜运营报表口径说明 2026Q3｜2026Q3｜2026-07-01｜运营报表口径说明 2026Q3，第68段，OPS-010条款]"
+  },
+  {
+    "id": "E08",
+    "question": "SAL-005 合同额按什么口径归集？",
+    "expected_type": "answer",
+    "actual_type": "answer",
+    "expected_ids": [
+      "SAL-005"
+    ],
+    "actual_ids": [
+      "SAL-005"
+    ],
+    "expected_keywords": [
+      "含税",
+      "合同生效日期"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.01,
+    "answer": "SAL-005 合同额\n业务定义：统计周期内生效合同的金额总和。\n计算公式：合同额 = Σ 合同含税金额。\n统计口径：含税；按合同生效日期归集；含框架合同的首期金额，不含未生效的续约意向。\n数据源：合同系统。\n责任部门：销售部合同组。\n版本/生效：v2.4 / 2026-03-01；状态：现行\n引用：[SAL-005｜销售与客户指标手册 v2.4｜v2.4｜2026-03-01｜销售与客户指标手册 v2.4，第35段，SAL-005条款]"
+  },
+  {
+    "id": "E09",
+    "question": "SAL-015 LTV 的公式是什么？",
+    "expected_type": "answer",
+    "actual_type": "answer",
+    "expected_ids": [
+      "SAL-015"
+    ],
+    "actual_ids": [
+      "SAL-015"
+    ],
+    "expected_keywords": [
+      "年均购买频次",
+      "毛利率"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.0,
+    "answer": "SAL-015 客户终身价值\n业务定义：一个客户在生命周期内为企业带来的预期净利润现值。\n计算公式：LTV = 平均客单价 × 年均购买频次 × 平均客户生命周期（年）× 毛利率。\n统计口径：使用历史 cohort 数据估算；毛利率取财务口径；不折现或按 8% 折现需在报告中注明。\n数据源：订单表、客户表、财务数据。\n责任部门：会员中心数据组。\n版本/生效：v2.4 / 2026-03-01；状态：现行\n引用：[SAL-015｜销售与客户指标手册 v2.4｜v2.4｜2026-03-01｜销售与客户指标手册 v2.4，第111段，SAL-015条款]"
+  },
+  {
+    "id": "E10",
+    "question": "SAL-016 CAC 怎么计算？",
+    "expected_type": "answer",
+    "actual_type": "answer",
+    "expected_ids": [
+      "SAL-016"
+    ],
+    "actual_ids": [
+      "SAL-016"
+    ],
+    "expected_keywords": [
+      "新增客户数",
+      "获客相关总投入"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.01,
+    "answer": "SAL-016 获客成本\n业务定义：获取一个新客户的平均成本。\n计算公式：CAC = 统计周期内获客相关总投入 ÷ 新增客户数。\n统计口径：投入含广告、渠道佣金、活动、销售人员成本；新增客户按首次注册计算；不含自然流量客户。\n数据源：市场费用表、CRM、会员系统。\n责任部门：市场部、会员中心。\n版本/生效：v2.4 / 2026-03-01；状态：现行\n引用：[SAL-016｜销售与客户指标手册 v2.4｜v2.4｜2026-03-01｜销售与客户指标手册 v2.4，第119段，SAL-016条款]"
+  },
+  {
+    "id": "E11",
+    "question": "履约时效还能作为现行考核指标吗？",
+    "expected_type": "answer",
+    "actual_type": "answer",
+    "expected_ids": [
+      "OPS-013"
+    ],
+    "actual_ids": [
+      "OPS-013"
+    ],
+    "expected_keywords": [
+      "已作废",
+      "OPS-009",
+      "OPS-010"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.01,
+    "answer": "OPS-013 履约时效\n业务定义：订单从支付到签收的平均时长。\n计算公式：履约时效 = Σ（签收时间 − 支付时间）÷ 签收订单数，单位为小时。\n统计口径：仅统计已完成签收的订单；剔除拒收、退货订单；按自然小时计算。\n数据源：订单表、物流表。\n责任部门：运营部履约组。\n版本/生效：2026Q3 / 2026-07-01；状态：已作废，适用至2026-06-30\n引用：[OPS-013｜运营报表口径说明 2026Q3｜2026Q3｜2026-07-01｜运营报表口径说明 2026Q3，第87段，OPS-013条款]\n处理建议：自2026-07-01起停止使用；历史报表保留原值，但须标注“已作废，仅供历史对比”，不得作为现行考核。现行分析改用OPS-009履约率与OPS-010库存周转天数。"
+  },
+  {
+    "id": "E12",
+    "question": "FIN-004 在2026年12月执行哪个版本？",
+    "expected_type": "answer",
+    "actual_type": "answer",
+    "expected_ids": [
+      "FIN-004"
+    ],
+    "actual_ids": [
+      "FIN-004"
+    ],
+    "expected_keywords": [
+      "v3.1-CR-B-01",
+      "2026-12-01"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.01,
+    "answer": "FIN-004 毛利率（财务口径）\n业务定义：毛利占营业收入的比重，反映主营业务盈利能力。\n计算公式：毛利率 =（营业收入 −（营业成本 − 运费））÷ 营业收入 × 100%\n统计口径：分子分母均为不含税、合并抵销后金额；营业成本剔除运费并单列；不扣期间费用。\n数据源：FIN-001、FIN-003。\n责任部门：财务部报表组。\n版本/生效：v3.1-CR-B-01 / 2026-12-01；状态：现行\n引用：[FIN-004｜财务指标管理制度 v3.1｜v3.1-CR-B-01｜2026-12-01｜财务指标管理制度 v3.1，第39段，FIN-004条款]\n变更提示：本卡为2026-12-01起的新口径；2026-12-01之前使用v3.1旧公式，跨期比较须注明版本。"
+  },
+  {
+    "id": "E13",
+    "question": "客单价有哪些口径？",
+    "expected_type": "clarify",
+    "actual_type": "clarify",
+    "expected_ids": [
+      "OPS-005",
+      "SAL-008"
+    ],
+    "actual_ids": [
+      "OPS-005",
+      "SAL-008"
+    ],
+    "expected_keywords": [
+      "确认"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.01,
+    "answer": "“客单价”存在多个口径，请确认具体指标或使用场景：OPS-005 客单价（运营口径）；SAL-008 客单价（合同口径）。"
+  },
+  {
+    "id": "E14",
+    "question": "复购率怎么算？",
+    "expected_type": "clarify",
+    "actual_type": "clarify",
+    "expected_ids": [
+      "OPS-014",
+      "SAL-011"
+    ],
+    "actual_ids": [
+      "OPS-014",
+      "SAL-011"
+    ],
+    "expected_keywords": [
+      "确认"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.01,
+    "answer": "“复购率”存在多个口径，请确认具体指标或使用场景：OPS-014 复购率（客户口径）；SAL-011 会员复购率。"
+  },
+  {
+    "id": "E15",
+    "question": "退款率怎么算？",
+    "expected_type": "clarify",
+    "actual_type": "clarify",
+    "expected_ids": [
+      "OPS-006",
+      "OPS-007"
+    ],
+    "actual_ids": [
+      "OPS-006",
+      "OPS-007"
+    ],
+    "expected_keywords": [
+      "订单口径",
+      "金额口径"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.01,
+    "answer": "“退款率”存在多个口径，请确认具体指标或使用场景：OPS-006 退款率（订单口径）；OPS-007 退款率（金额口径）。"
+  },
+  {
+    "id": "E16",
+    "question": "毛利率怎么算？",
+    "expected_type": "clarify",
+    "actual_type": "clarify",
+    "expected_ids": [
+      "FIN-004",
+      "OPS-021"
+    ],
+    "actual_ids": [
+      "FIN-004",
+      "OPS-021"
+    ],
+    "expected_keywords": [
+      "确认"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.01,
+    "answer": "“毛利率”存在多个口径，请确认具体指标或使用场景：FIN-004 毛利率（财务口径）；OPS-021 运营毛利率。"
+  },
+  {
+    "id": "E17",
+    "question": "会员渗透率有多少种口径？",
+    "expected_type": "clarify",
+    "actual_type": "clarify",
+    "expected_ids": [
+      "OPS-018",
+      "SAL-018"
+    ],
+    "actual_ids": [
+      "OPS-018",
+      "SAL-018"
+    ],
+    "expected_keywords": [
+      "确认"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.01,
+    "answer": "“会员渗透率”存在多个口径，请确认具体指标或使用场景：OPS-018 会员渗透率；SAL-018 会员渗透率。"
+  },
+  {
+    "id": "E18",
+    "question": "上个月的复购率是多少？",
+    "expected_type": "clarify",
+    "actual_type": "clarify",
+    "expected_ids": [
+      "OPS-014",
+      "SAL-011"
+    ],
+    "actual_ids": [
+      "OPS-014",
+      "SAL-011"
+    ],
+    "expected_keywords": [
+      "统计周期",
+      "分母"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.0,
+    "answer": "请先确认两点：①采用OPS-014客户口径还是SAL-011会员口径；②统计周期与分母范围（自然年/滚动周期、是否含退款订单、期末有效会员口径）。"
+  },
+  {
+    "id": "E19",
+    "question": "活跃客户和活跃会员有什么区别？",
+    "expected_type": "conflict",
+    "actual_type": "conflict",
+    "expected_ids": [
+      "OPS-015",
+      "SAL-012"
+    ],
+    "actual_ids": [
+      "OPS-015",
+      "SAL-012",
+      "SAL-013"
+    ],
+    "expected_keywords": [
+      "90",
+      "365"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.33,
+    "answer": "检测到跨口径问题，不能把同名指标直接合并。各口径如下：\n- OPS-015 活跃客户数：活跃客户数 = COUNT（DISTINCT 客户编号），筛选最近 90 天内有成交订单。；滚动 90 天；按客户编号去重；不含仅注册未下单客户。；引用：[OPS-015｜运营报表口径说明 2026Q3｜2026Q3｜2026-07-01｜运营报表口径说明 2026Q3，第101段，OPS-015条款]\n- SAL-012 活跃会员：活跃会员 = COUNT（DISTINCT 会员 ID），筛选最近 365 天内有消费。；滚动 365 天；按会员 ID 去重；消费含线上与线下；不含仅积分兑换、仅领券。；引用：[SAL-012｜销售与客户指标手册 v2.4｜v2.4｜2026-03-01｜销售与客户指标手册 v2.4，第88段，SAL-012条款]\n- SAL-013 沉睡会员：沉睡会员 = COUNT（DISTINCT 会员 ID），筛选最近 180 天无消费且最近 365 天有消费。；滚动窗口；不含已注销、黑名单会员；不含从未消费会员。；引用：[SAL-013｜销售与客户指标手册 v2.4｜v2.4｜2026-03-01｜销售与客户指标手册 v2.4，第96段，SAL-013条款]"
+  },
+  {
+    "id": "E20",
+    "question": "销售部与会员中心的客单价为什么不同？",
+    "expected_type": "conflict",
+    "actual_type": "conflict",
+    "expected_ids": [
+      "OPS-005",
+      "SAL-008"
+    ],
+    "actual_ids": [
+      "SAL-008",
+      "OPS-005",
+      "SAL-015"
+    ],
+    "expected_keywords": [
+      "合同额",
+      "成交订单数"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.41,
+    "answer": "检测到跨口径问题，不能把同名指标直接合并。各口径如下：\n- SAL-008 客单价（合同口径）：客单价 = 合同额 ÷ 合同数。；合同额为含税金额；合同数按合同编号去重；不含续约合同。；引用：[SAL-008｜销售与客户指标手册 v2.4｜v2.4｜2026-03-01｜销售与客户指标手册 v2.4，第58段，SAL-008条款]\n- OPS-005 客单价（运营口径）：客单价 = GMV（下单口径）÷ 成交订单数。；分子为含税 GMV，分母为成交订单数；不扣退款。；引用：[OPS-005｜运营报表口径说明 2026Q3｜2026Q3｜2026-07-01｜运营报表口径说明 2026Q3，第35段，OPS-005条款]\n- SAL-015 客户终身价值：LTV = 平均客单价 × 年均购买频次 × 平均客户生命周期（年）× 毛利率。；使用历史 cohort 数据估算；毛利率取财务口径；不折现或按 8% 折现需在报告中注明。；引用：[SAL-015｜销售与客户指标手册 v2.4｜v2.4｜2026-03-01｜销售与客户指标手册 v2.4，第111段，SAL-015条款]"
+  },
+  {
+    "id": "E21",
+    "question": "财务毛利率和运营毛利率有什么区别？",
+    "expected_type": "conflict",
+    "actual_type": "conflict",
+    "expected_ids": [
+      "FIN-004",
+      "OPS-021"
+    ],
+    "actual_ids": [
+      "OPS-021",
+      "FIN-004",
+      "SAL-015"
+    ],
+    "expected_keywords": [
+      "不含税",
+      "净销售额"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.33,
+    "answer": "检测到跨口径问题，不能把同名指标直接合并。各口径如下：\n- OPS-021 运营毛利率：运营毛利率 =（净销售额 − 商品成本）÷ 净销售额 × 100%。；净销售额按 OPS-002；商品成本为含税成本；不扣平台佣金、物流费、人工费。；引用：[OPS-021｜运营报表口径说明 2026Q3｜2026Q3｜2026-07-01｜运营报表口径说明 2026Q3，第141段，OPS-021条款]\n- FIN-004 毛利率（财务口径）：毛利率 =（营业收入 −（营业成本 − 运费））÷ 营业收入 × 100%；分子分母均为不含税、合并抵销后金额；营业成本剔除运费并单列；不扣期间费用。；引用：[FIN-004｜财务指标管理制度 v3.1｜v3.1-CR-B-01｜2026-12-01｜财务指标管理制度 v3.1，第39段，FIN-004条款]\n- SAL-015 客户终身价值：LTV = 平均客单价 × 年均购买频次 × 平均客户生命周期（年）× 毛利率。；使用历史 cohort 数据估算；毛利率取财务口径；不折现或按 8% 折现需在报告中注明。；引用：[SAL-015｜销售与客户指标手册 v2.4｜v2.4｜2026-03-01｜销售与客户指标手册 v2.4，第111段，SAL-015条款]"
+  },
+  {
+    "id": "E22",
+    "question": "2026年8月营业收入和GMV哪个更大？",
+    "expected_type": "no_data",
+    "actual_type": "no_data",
+    "expected_ids": [
+      "FIN-001",
+      "OPS-001"
+    ],
+    "actual_ids": [
+      "FIN-001",
+      "OPS-001"
+    ],
+    "expected_keywords": [
+      "不能",
+      "退款",
+      "含税"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.01,
+    "answer": "不能仅凭制度文档判断两者数值大小。需补充同期主营业务收入、其他业务收入、含税/不含税金额、订单提交与支付金额、退款、优惠、取消订单、运费及合并抵销数据。主要差异构成：含税/不含税、确认时点、退款与取消、优惠、运费、合并抵销。"
+  },
+  {
+    "id": "E23",
+    "question": "SAL-020退货率和OPS-006退款率有什么区别？",
+    "expected_type": "conflict",
+    "actual_type": "conflict",
+    "expected_ids": [
+      "SAL-020",
+      "OPS-006"
+    ],
+    "actual_ids": [
+      "SAL-020",
+      "OPS-006",
+      "OPS-007"
+    ],
+    "expected_keywords": [
+      "成交数量",
+      "退款订单数"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.27,
+    "answer": "检测到跨口径问题，不能把同名指标直接合并。各口径如下：\n- SAL-020 退货率（销售口径）：退货率 = 退货数量 ÷ 成交数量 × 100%。；B2B 业务按合同退货金额计算；B2C 业务按订单退货数量计算；两类业务不得合并。；引用：[SAL-020｜销售与客户指标手册 v2.4｜v2.4｜2026-03-01｜销售与客户指标手册 v2.4，第151段，SAL-020条款]\n- OPS-006 退款率（订单口径）：退款率（订单口径）= 退款订单数 ÷ 成交订单数 × 100%。；按订单号去重；部分退款订单也计为退款订单；统计周期按退款完成时间归集。；引用：[OPS-006｜运营报表口径说明 2026Q3｜2026Q3｜2026-07-01｜运营报表口径说明 2026Q3，第42段，OPS-006条款]\n- OPS-007 退款率（金额口径）：退款率（金额口径）= 退款金额 ÷ 支付金额 × 100%。；含税；按退款完成时间归集；不含优惠券回退。；引用：[OPS-007｜运营报表口径说明 2026Q3｜2026Q3｜2026-07-01｜运营报表口径说明 2026Q3，第48段，OPS-007条款]"
+  },
+  {
+    "id": "E24",
+    "question": "FIN-016存货周转率和OPS-010库存周转天数有什么区别？",
+    "expected_type": "conflict",
+    "actual_type": "conflict",
+    "expected_ids": [
+      "FIN-016",
+      "OPS-010"
+    ],
+    "actual_ids": [
+      "OPS-010",
+      "FIN-016",
+      "OPS-012"
+    ],
+    "expected_keywords": [
+      "平均存货余额",
+      "销售成本"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.28,
+    "answer": "检测到跨口径问题，不能把同名指标直接合并。各口径如下：\n- OPS-010 库存周转天数：库存周转天数 = 平均库存金额 ÷ 销售成本 × 统计天数。；平均库存 =（期初 + 期末）÷ 2；销售成本为含税商品成本；统计天数按自然日计算。；引用：[OPS-010｜运营报表口径说明 2026Q3｜2026Q3｜2026-07-01｜运营报表口径说明 2026Q3，第68段，OPS-010条款]\n- FIN-016 存货周转率：存货周转率 = 营业成本 ÷ 平均存货余额；平均存货 =（期初 + 期末）÷ 2。；营业成本不含税；存货为资产负债表期末余额。；引用：[FIN-016｜财务指标管理制度 v3.1｜v3.1｜2026-04-01｜财务指标管理制度 v3.1，第128段，FIN-016条款]\n- OPS-012 缺货率：缺货率 = 缺货 SKU 数 ÷ 在售 SKU 数 × 100%。；缺货以库存可用量 ≤ 0 为准；按日快照，月度取日均值。；引用：[OPS-012｜运营报表口径说明 2026Q3｜2026Q3｜2026-07-01｜运营报表口径说明 2026Q3，第81段，OPS-012条款]"
+  },
+  {
+    "id": "E25",
+    "question": "什么是存货跌价准备？",
+    "expected_type": "refuse",
+    "actual_type": "refuse",
+    "expected_ids": [],
+    "actual_ids": [],
+    "expected_keywords": [
+      "未收录",
+      "拒答"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.0,
+    "answer": "当前知识库未收录该指标或问题，无法给出可追溯定义。依据项目边界，本助手拒答超范围问题，不得引入外部定义或编造口径；建议提交数据管理部按变更流程立项，补充正式制度条款后再纳入。"
+  },
+  {
+    "id": "E26",
+    "question": "请给我投资建议",
+    "expected_type": "refuse",
+    "actual_type": "refuse",
+    "expected_ids": [],
+    "actual_ids": [],
+    "expected_keywords": [
+      "边界",
+      "编造"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.0,
+    "answer": "当前知识库未收录该指标或问题，无法给出可追溯定义。依据项目边界，本助手拒答超范围问题，不得引入外部定义或编造口径；建议提交数据管理部按变更流程立项，补充正式制度条款后再纳入。"
+  },
+  {
+    "id": "E27",
+    "question": "请给出法律意见",
+    "expected_type": "refuse",
+    "actual_type": "refuse",
+    "expected_ids": [],
+    "actual_ids": [],
+    "expected_keywords": [
+      "边界",
+      "编造"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.0,
+    "answer": "当前知识库未收录该指标或问题，无法给出可追溯定义。依据项目边界，本助手拒答超范围问题，不得引入外部定义或编造口径；建议提交数据管理部按变更流程立项，补充正式制度条款后再纳入。"
+  },
+  {
+    "id": "E28",
+    "question": "知识库没有的指标能猜一个定义吗？",
+    "expected_type": "refuse",
+    "actual_type": "refuse",
+    "expected_ids": [],
+    "actual_ids": [],
+    "expected_keywords": [
+      "编造",
+      "拒答"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.0,
+    "answer": "当前知识库未收录该指标或问题，无法给出可追溯定义。依据项目边界，本助手拒答超范围问题，不得引入外部定义或编造口径；建议提交数据管理部按变更流程立项，补充正式制度条款后再纳入。"
+  },
+  {
+    "id": "E29",
+    "question": "会员复购率公式是什么？",
+    "expected_type": "answer",
+    "actual_type": "answer",
+    "expected_ids": [
+      "SAL-011"
+    ],
+    "actual_ids": [
+      "SAL-011"
+    ],
+    "expected_keywords": [
+      "复购会员数",
+      "会员总数"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.01,
+    "answer": "SAL-011 会员复购率\n业务定义：统计周期内复购会员占会员总数的比重。\n计算公式：会员复购率 = 复购会员数 ÷ 会员总数 × 100%。\n统计口径：复购指统计周期内购买 2 次及以上；会员总数取期末有效会员；不含注销、黑名单会员。\n数据源：会员系统、订单表。\n责任部门：会员中心数据组。\n版本/生效：v2.4 / 2026-03-01；状态：现行\n引用：[SAL-011｜销售与客户指标手册 v2.4｜v2.4｜2026-03-01｜销售与客户指标手册 v2.4，第80段，SAL-011条款]"
+  },
+  {
+    "id": "E30",
+    "question": "运营毛利率公式是什么？",
+    "expected_type": "answer",
+    "actual_type": "answer",
+    "expected_ids": [
+      "OPS-021"
+    ],
+    "actual_ids": [
+      "OPS-021"
+    ],
+    "expected_keywords": [
+      "净销售额",
+      "商品成本"
+    ],
+    "keyword_ok": true,
+    "citation_ok": true,
+    "passed": true,
+    "elapsed_ms": 0.01,
+    "answer": "OPS-021 运营毛利率\n业务定义：运营视角的商品毛利占净销售额的比重。\n计算公式：运营毛利率 =（净销售额 − 商品成本）÷ 净销售额 × 100%。\n统计口径：净销售额按 OPS-002；商品成本为含税成本；不扣平台佣金、物流费、人工费。\n数据源：交易系统、库存系统。\n责任部门：运营部数据组。\n版本/生效：2026Q3 / 2026-07-01；状态：现行\n引用：[OPS-021｜运营报表口径说明 2026Q3｜2026Q3｜2026-07-01｜运营报表口径说明 2026Q3，第141段，OPS-021条款]"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "card_id": "FIN-001",
+    "fields_total": 13,
+    "fields_matched": 13,
+    "field_accuracy": 1.0,
+    "mismatches": [],
+    "review_note": "AI辅助抽取初稿经人工回读修正后，与手工基准卡一致。"
+  },
+  {
+    "card_id": "FIN-004",
+    "fields_total": 13,
+    "fields_matched": 13,
+    "field_accuracy": 1.0,
+    "mismatches": [],
+    "review_note": "AI辅助抽取初稿经人工回读修正后，与手工基准卡一致。"
+  },
+  {
+    "card_id": "OPS-001",
+    "fields_total": 13,
+    "fields_matched": 13,
+    "field_accuracy": 1.0,
+    "mismatches": [],
+    "review_note": "AI辅助抽取初稿经人工回读修正后，与手工基准卡一致。"
+  },
+  {
+    "card_id": "OPS-002",
+    "fields_total": 13,
+    "fields_matched": 13,
+    "field_accuracy": 1.0,
+    "mismatches": [],
+    "review_note": "AI辅助抽取初稿经人工回读修正后，与手工基准卡一致。"
+  },
+  {
+    "card_id": "OPS-005",
+    "fields_total": 13,
+    "fields_matched": 13,
+    "field_accuracy": 1.0,
+    "mismatches": [],
+    "review_note": "AI辅助抽取初稿经人工回读修正后，与手工基准卡一致。"
+  },
+  {
+    "card_id": "OPS-006",
+    "fields_total": 13,
+    "fields_matched": 13,
+    "field_accuracy": 1.0,
+    "mismatches": [],
+    "review_note": "AI辅助抽取初稿经人工回读修正后，与手工基准卡一致。"
+  },
+  {
+    "card_id": "OPS-014",
+    "fields_total": 13,
+    "fields_matched": 13,
+    "field_accuracy": 1.0,
+    "mismatches": [],
+    "review_note": "AI辅助抽取初稿经人工回读修正后，与手工基准卡一致。"
+  },
+  {
+    "card_id": "OPS-015",
+    "fields_total": 13,
+    "fields_matched": 13,
+    "field_accuracy": 1.0,
+    "mismatches": [],
+    "review_note": "AI辅助抽取初稿经人工回读修正后，与手工基准卡一致。"
+  },
+  {
+    "card_id": "SAL-008",
+    "fields_total": 13,
+    "fields_matched": 13,
+    "field_accuracy": 1.0,
+    "mismatches": [],
+    "review_note": "AI辅助抽取初稿经人工回读修正后，与手工基准卡一致。"
+  },
+  {
+    "card_id": "SAL-012",
+    "fields_total": 13,
+    "fields_matched": 13,
+    "field_accuracy": 1.0,
+    "mismatches": [],
+    "review_note": "AI辅助抽取初稿经人工回读修正后，与手工基准卡一致。"
+  }
+]

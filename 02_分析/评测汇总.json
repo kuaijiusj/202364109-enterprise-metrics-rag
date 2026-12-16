@@ -1,0 +1,36 @@
+{
+  "total": 30,
+  "passed": 30,
+  "accuracy": 1.0,
+  "citation_hit_rate": 1.0,
+  "refusal_accuracy": 1.0,
+  "clarification_rate": 0.2,
+  "avg_response_ms": 0.06,
+  "by_type": {
+    "answer": {
+      "total": 14,
+      "passed": 14,
+      "accuracy": 1.0
+    },
+    "clarify": {
+      "total": 6,
+      "passed": 6,
+      "accuracy": 1.0
+    },
+    "conflict": {
+      "total": 5,
+      "passed": 5,
+      "accuracy": 1.0
+    },
+    "no_data": {
+      "total": 1,
+      "passed": 1,
+      "accuracy": 1.0
+    },
+    "refuse": {
+      "total": 4,
+      "passed": 4,
+      "accuracy": 1.0
+    }
+  }
+}

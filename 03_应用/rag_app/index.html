@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>启明零售集团 · 指标口径问答助手</title>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--ink:#18263b;--muted:#637089;--brand:#2457d6;--line:#dce3ef;--warn:#a15c00;--ok:#16784a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 "Microsoft YaHei",system-ui,sans-serif}
+header{background:linear-gradient(120deg,#163a8a,#2457d6);color:#fff;padding:34px 20px 28px}.wrap{max-width:980px;margin:auto}header h1{margin:0 0 8px;font-size:27px}header p{margin:0;opacity:.9}
+main{max-width:980px;margin:26px auto;padding:0 20px 40px}.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 8px 24px #1c355b0b}
+.row{display:flex;gap:12px}input{flex:1;padding:13px 15px;border:1px solid #b9c6db;border-radius:9px;font-size:15px;outline:none}input:focus{border-color:var(--brand);box-shadow:0 0 0 3px #2457d61a}button{padding:13px 22px;border:0;border-radius:9px;background:var(--brand);color:#fff;font-weight:600;cursor:pointer}button:disabled{opacity:.6;cursor:wait}
+.examples{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.chip{border:1px solid #cbd7ea;background:#f8faff;color:#2a4d8f;border-radius:18px;padding:5px 11px;cursor:pointer;font-size:13px}.chip:hover{background:#eaf0ff}
+#answer{white-space:pre-wrap;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}.tag{display:inline-block;border-radius:5px;padding:2px 8px;font-size:12px;font-weight:700;margin-bottom:10px}.answer{background:#e7f6ee;color:var(--ok)}.conflict{background:#fff0d9;color:var(--warn)}.clarify{background:#e8efff;color:#2457d6}.refuse,.no_data{background:#fdecec;color:#a12c2c}.meta{color:var(--muted);font-size:13px;margin-top:12px}.hint{color:var(--muted);font-size:13px;margin-top:16px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>指标口径知识库 · RAG 问答助手</h1><p>64张指标卡｜版本可追溯｜冲突可识别｜超范围会拒答｜本地离线运行</p></div></header>
+<main>
+<section class="panel">
+<div class="row"><input id="q" placeholder="例如：FIN-004 毛利率怎么算？客单价有哪些口径？" autocomplete="off"><button id="ask">提问</button></div>
+<div class="examples">
+<span class="chip">FIN-004 毛利率怎么算？</span><span class="chip">客单价有哪些口径？</span><span class="chip">活跃客户和活跃会员有什么区别？</span><span class="chip">履约时效还能用吗？</span><span class="chip">什么是存货跌价准备？</span>
+</div>
+<div id="answer"><span class="hint">回答将附指标卡编号、文档、版本、生效日期与原文段落。点击上方示例可快速体验。</span></div>
+</section>
+</main>
+<script>
+const input=document.getElementById('q'),btn=document.getElementById('ask'),out=document.getElementById('ask')&&document.getElementById('answer');
+const labels={answer:'可回答',conflict:'口径冲突',clarify:'需要澄清',refuse:'超范围拒答',no_data:'缺少数据'};
+async function ask(q){if(!q.trim())return;btn.disabled=true;out.innerHTML='正在检索知识库…';try{const r=await fetch('/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:q})});const d=await r.json();out.innerHTML=`<span class="tag ${d.type}">${labels[d.type]||'结果'}</span>\n${d.text}\n<div class="meta">响应耗时：${d.elapsed_ms??'-'} ms｜知识库版本：v2（CR-B-01）</div>`;}catch(e){out.textContent='服务连接失败，请确认已运行 python3 app.py。';}finally{btn.disabled=false;}}
+btn.onclick=()=>ask(input.value);input.addEventListener('keydown',e=>{if(e.key==='Enter')ask(input.value)});document.querySelectorAll('.chip').forEach(x=>x.onclick=()=>{input.value=x.textContent;ask(x.textContent)});
+</script>
+</body>
+</html>

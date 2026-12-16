@@ -1,0 +1,13 @@
+{
+  "manual_cards": 10,
+  "fields_per_card": 13,
+  "field_checks": 130,
+  "matched_fields": 130,
+  "field_accuracy": 1.0,
+  "initial_failure_modes": [
+    "引用编号被误判为新指标标题",
+    "括号口径限定词丢失",
+    "相似指标名称检索排序错误"
+  ],
+  "note": "准确率为修正后结果；修正前问题见06_过程/AI纠错记录.md。"
+}
